@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">NutriBite</string>
+    <string name="recipes">Recipes</string>
+    <string name="communities">Communities</string>
+    <string name="planner">Meal Planner</string>
+    <string name="profile">Profile</string>
+    <string name="recipe_details">Recipe Details</string>
+    <string name="saved_recipes">Favourite Recipes</string>
+    <string name="login">Login</string>
+    <string name="sign_up">Sign Up</string>
+</resources>
